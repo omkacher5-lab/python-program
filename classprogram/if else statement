@@ -1,0 +1,77 @@
+# x1 = int(input("enter the no"))
+# x2 = int(input("enter the no"))
+# x3 = int(input("enter the no"))
+# y1 = int(input("enter the no"))
+# y2 = int(input("enter the no"))
+# y3 = int(input("enter the no"))
+# area = int((1/2)*( x1*(y2-y3) + x2*(y3-y1) + x3*(y1-y2)))
+# print(area)
+# if area == 0:
+#     print("colinear")
+# else:
+#     print("not colinear")
+
+ # question 13 
+
+# x1 = int(input("enter the center no "))
+# y1 = int(input("enter the center no"))
+# r = int(input("enter the center no"))
+# a = int(input("enter the center no "))
+# b = int(input("enter the center no"))
+
+# distance = ((x1-a)**2 + (y1-b)**2)
+# dis = distance**0.5
+# if r== dis:
+#     print("point lie on circle")
+# elif r<dis:
+#     print("point lie outside circle")
+# else:
+#     print("point lie inside circle")
+
+ # question 14
+
+# a = int(input("enter the side a"))
+# b = int(input("enter the side b"))
+# c = int(input("enter the side c"))
+
+# if a+b>c or a+c>b or b+c>a:
+#     print("its sides of a triangle")
+
+# if a == b and b == c and c == a:
+#     print("its equilateral triangle")
+# elif a==b or b==c or c==a:
+#     print("its isolecus triangle")
+# else:
+#     print("its right angle triangle")   
+
+# a = int(input("enter the three digit no "))
+# originalno = a
+# b = a%10
+# a = a//10
+# b *=10
+# b += (a%10) 
+# a = a//10
+# b *=10
+# b += (a%10) 
+# reverse = b
+# print(b)
+ 
+# if originalno == reverse:
+#     print("no")
+# else:
+#     print("yes")    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
